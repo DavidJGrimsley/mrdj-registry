@@ -1,0 +1,26 @@
+{
+  "version": "1.0.0",
+  "updatedAt": "2026-01-20T00:00:00.000Z",
+  "servers": [
+    {
+      "id": "mrdj-app-mcp",
+      "type": "mcp",
+      "portfolioUrl": "https://davidjgrimsley.com/public-facing/mcp/mrdj-app-mcp/portfolio.json"
+    },
+    {
+      "id": "mrdj-pokemon-mcp",
+      "type": "mcp",
+      "portfolioUrl": "https://davidjgrimsley.com/public-facing/mcp/mrdj-pokemon-mcp/portfolio.json"
+    },
+    {
+      "id": "mrdj-fne-mcp",
+      "type": "mcp",
+      "portfolioUrl": "https://davidjgrimsley.com/public-facing/mcp/mrdj-fne-mcp/portfolio.json"
+    },
+    {
+      "id": "quantum-echo-api",
+      "type": "api",
+      "portfolioUrl": "https://davidjgrimsley.com/public-facing/api/quantum/portfolio.json"
+    }
+  ]
+}
